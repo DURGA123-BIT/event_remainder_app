@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Reminder App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Event Reminder App</h2>
+
+    <form id="eventForm">
+        <input type="text" id="eventName" placeholder="Event Name" required>
+        <input type="datetime-local" id="eventTime" required>
+        <button type="submit">Add Reminder</button>
+    </form>
+
+    <h3>Your Reminders</h3>
+    <ul id="eventList"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
